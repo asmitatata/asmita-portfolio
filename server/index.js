@@ -9,9 +9,7 @@ const PORT = process.env.PORT || 5000;
 
 const logFilePath = path.join(__dirname, 'messages.log');
 
-app.use(cors({
-  origin: process.env.CLIENT_ORIGIN || 'http://localhost:5173',
-}));
+app.use(cors());
 app.use(express.json());
 
 app.get('/', (_req, res) => {
